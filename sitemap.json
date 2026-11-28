@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-11-28",
   "canonical_xml": "https://www.ibdpal.org/sitemap.xml",
   "plain_text": "https://www.ibdpal.org/sitemap.txt",
   "html_map": "https://www.ibdpal.org/sitemap",
-  "url_count": 430,
+  "url_count": 431,
   "urls": [
     {
       "loc": "https://www.ibdpal.org/",
       "path": "/",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "changefreq": "weekly",
       "priority": 1.0
     },
@@ -22,7 +22,7 @@
     {
       "loc": "https://www.ibdpal.org/about-founders",
       "path": "/about-founders",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "changefreq": "monthly",
       "priority": 0.55
     },
@@ -92,7 +92,7 @@
     {
       "loc": "https://www.ibdpal.org/executive-summary",
       "path": "/executive-summary",
-      "lastmod": "2026-08-06",
+      "lastmod": "2026-11-26",
       "changefreq": "yearly",
       "priority": 0.55
     },
@@ -127,7 +127,7 @@
     {
       "loc": "https://www.ibdpal.org/founder",
       "path": "/founder",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "changefreq": "monthly",
       "priority": 0.55
     },
@@ -169,7 +169,7 @@
     {
       "loc": "https://www.ibdpal.org/ibd-nutrition",
       "path": "/ibd-nutrition",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-26",
       "changefreq": "monthly",
       "priority": 0.88
     },
@@ -246,7 +246,7 @@
     {
       "loc": "https://www.ibdpal.org/research",
       "path": "/research",
-      "lastmod": "2026-11-14",
+      "lastmod": "2026-11-28",
       "changefreq": "monthly",
       "priority": 0.94
     },
@@ -267,7 +267,7 @@
     {
       "loc": "https://www.ibdpal.org/sitemap",
       "path": "/sitemap",
-      "lastmod": "2026-11-26",
+      "lastmod": "2026-11-28",
       "changefreq": "monthly",
       "priority": 0.7
     },
@@ -2643,6 +2643,13 @@
       "lastmod": "2026-08-21",
       "changefreq": "yearly",
       "priority": 0.55
+    },
+    {
+      "loc": "https://www.ibdpal.org/research/aryan-shashi-kumar-bacteriophage-research",
+      "path": "/research/aryan-shashi-kumar-bacteriophage-research",
+      "lastmod": "2026-11-28",
+      "changefreq": "monthly",
+      "priority": 0.75
     },
     {
       "loc": "https://www.ibdpal.org/support/alabama",

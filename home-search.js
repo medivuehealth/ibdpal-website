@@ -79,6 +79,11 @@
     'humira vs stelara': ['/blog/adalimumab-vs-ustekinumab-ibd'],
     'can i eat': ['/foods-ibd'],
     'foods ibd': ['/foods-ibd'],
+    'aryan shashi kumar': ['/founder', '/research/aryan-shashi-kumar-bacteriophage-research'],
+    'aryan kumar': ['/founder', '/research/aryan-shashi-kumar-bacteriophage-research'],
+    kronosvirus: ['/research/aryan-shashi-kumar-bacteriophage-research'],
+    'bacteriophage genomics': ['/research/aryan-shashi-kumar-bacteriophage-research'],
+    pmc13120211: ['/research/aryan-shashi-kumar-bacteriophage-research'],
   };
 
   function escapeHtml(s) {

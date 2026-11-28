@@ -947,12 +947,12 @@ PAGES = {
     ),
     "founder.html": (
         "Aryan Shashi Kumar | MediVue Founder | IBDPal",
-        "Aryan Shashi Kumar, founder of MediVue and IBDPal, and author of Eating With IBD on Amazon: clear Crohn’s and colitis education.",
+        "Aryan Shashi Kumar, founder and executive director of MediVue and IBDPal; Eating With IBD author; recognized in University of South Carolina bacteriophage research (PMC13120211).",
         "/founder",
         """
             <article class="support-section seo-landing">
                 <h1>Aryan Shashi Kumar</h1>
-                <p class="support-intro">Founder of MediVue &amp; IBDPal · Author of <cite>Eating With IBD</cite> on Amazon</p>
+                <p class="support-intro">Founder and executive director of MediVue &amp; IBDPal · Author of <cite>Eating With IBD</cite> · Student researcher acknowledged in University of South Carolina bacteriophage genomics research</p>
                 <figure class="founder-name-mark">
                     <img src="/assets/founder-name.png" width="643" height="102" alt="Aryan Shashi Kumar" decoding="async" loading="lazy" draggable="false">
                 </figure>
@@ -966,6 +966,12 @@ PAGES = {
                     <h2>Eating With IBD on Amazon</h2>
                     <p><strong>Eating With IBD</strong> by Aryan Shashi Kumar is the Amazon book companion to free IBDPal nutrition education. It is written for patients and caregivers who want clearer food language alongside clinic care.</p>
                     <p><a href="/eating-with-ibd">Book page on IBDPal</a> · <a href="https://www.amazon.com/dp/B0HHYZL27M" target="_blank" rel="noopener noreferrer">Buy Eating With IBD on Amazon</a></p>
+                </section>
+                <section class="seo-landing__block">
+                    <h2>Published bacteriophage research recognition</h2>
+                    <p>Aryan, a student researcher at Marvin Ridge High School, has been formally acknowledged for data analysis contributions in the scientific paper &ldquo;New Species of Kronosvirus Bacteriophages That Infect Caulobacter Strain CBR1,&rdquo; led by Dr. Bert Ely at the University of South Carolina.</p>
+                    <p>His contributions included comparative genomic analyses and the construction of a phylogenetic tree, supporting the identification and classification of new bacteriophage species. His work appears in Table 2 and Figure 2 of the published paper. His broader bacteriophage research experience includes isolating six Caulobacter bacteriophages from more than 40 environmental samples and conducting computational analyses of viral genomes. The project also earned first place in Senior Biological Sciences B at the 2026 North Carolina Science and Engineering Region 6 Fair.</p>
+                    <p><a href="/research/aryan-shashi-kumar-bacteriophage-research">Research recognition page</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13120211/" rel="noopener noreferrer">PubMed Central PMC13120211</a></p>
                 </section>
                 <section class="seo-landing__block">
                     <h2>What the work stands for</h2>
@@ -987,7 +993,7 @@ PAGES = {
                 <section class="seo-landing__block">
                     <h2>Try IBDPal</h2>
                     <p><a href="https://apps.apple.com/app/ibdpal" class="app-store-badge" rel="noopener noreferrer">Download on the App Store</a></p>
-                    <p><a href="/#about-founders">Founders on homepage</a> · <a href="/eating-with-ibd">Eating With IBD book</a> · <a href="/about">About IBDPal</a> · <a href="/contact">Contact us</a></p>
+                    <p><a href="/#about-founders">Founders on homepage</a> · <a href="/research/aryan-shashi-kumar-bacteriophage-research">Bacteriophage research recognition</a> · <a href="/eating-with-ibd">Eating With IBD book</a> · <a href="/about">About IBDPal</a> · <a href="/contact">Contact us</a></p>
                 </section>
             </article>
         """,

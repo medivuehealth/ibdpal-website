@@ -1062,6 +1062,10 @@
       "destination": "/research.html"
     },
     {
+      "source": "/research/:slug",
+      "destination": "/research/:slug.html"
+    },
+    {
       "source": "/glossary",
       "destination": "/glossary.html"
     },

@@ -91,6 +91,9 @@ def path_to_url(rel: Path) -> str | None:
     if len(parts) == 2 and parts[0] == "patient-stories" and name.endswith(".html"):
         return f"/patient-stories/{name[:-5]}"
 
+    if len(parts) == 2 and parts[0] == "research" and name.endswith(".html"):
+        return f"/research/{name[:-5]}"
+
     if len(parts) == 2 and parts[0] == "es" and name.endswith(".html"):
         return f"/es/{name[:-5]}"
 
