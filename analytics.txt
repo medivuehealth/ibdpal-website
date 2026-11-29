@@ -8,7 +8,7 @@ anchor_date: 2026-09-05
 total_readers_display_baseline: 20000
 page_views_display_baseline: 62000
 typical_daily_visitors: 95
-countries_reached_verified: 106
+countries_reached_verified: 108
 countries_source: Vercel Web Analytics country breakdown (aggregated)
 
 ## Library snapshot
