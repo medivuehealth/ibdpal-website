@@ -4,7 +4,7 @@
   window.IBDPAL_SITE_CONFIG = Object.assign({}, window.IBDPAL_SITE_CONFIG, {
     webApiBase: '/api/web',
     // Verified from Vercel Web Analytics (www.ibdpal.org) - Nov 26, 2026.
-    // Countries reached = 108 (Vercel Web Analytics country/page breakdown).
+    // Countries reached = 110 (Vercel Web Analytics country/page breakdown).
     // Sep 2026 projection refresh: displayed readers ~20K+ (was ~12.5K+ / prior 10.5K+).
     // Page views kept near the recent ~3.1x readers ratio seen in live header math.
     reachMetrics: {
@@ -20,8 +20,8 @@
       internationalGrowthPerDay: 0.003,
       maxInternationalMultiplier: 2.2,
       // Pin header "countries" to Vercel Analytics until the next verified refresh.
-      internationalCountriesVerified: 108,
-      internationalCountriesStart: 108,
+      internationalCountriesVerified: 110,
+      internationalCountriesStart: 110,
       internationalCountriesCap: 120,
       internationalCountriesPace: 0
     },
