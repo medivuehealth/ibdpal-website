@@ -151,31 +151,31 @@ window.IBDPAL_HOME_ENGAGEMENT = {
     {
       "id": "awareness-calendar",
       "months": [
-        11
+        12
       ],
       "eyebrow": "New feature",
-      "title": "November: National Family Caregivers Month",
+      "title": "December: Crohn's & Colitis Awareness Week (Dec 1-7, US)",
       "note": "Browse the IBD awareness calendar by month. Coral days mark key campaign dates.",
       "links": [
         {
-          "url": "/ibd-awareness-calendar#m-11",
-          "title": "Open November awareness calendar"
+          "url": "/ibd-awareness-calendar#m-12",
+          "title": "Open December awareness calendar"
         },
         {
-          "url": "/guides/partner-caregiver-ibd",
-          "title": "Partners and caregivers guide"
+          "url": "/crohns-disease",
+          "title": "Crohn's disease hub"
         },
         {
-          "url": "/blog/partner-caregiver-ibd",
-          "title": "Partners and caregivers article"
+          "url": "/ulcerative-colitis",
+          "title": "Ulcerative colitis hub"
         },
         {
-          "url": "/pediatric-caregivers",
-          "title": "Pediatric caregiver hub"
+          "url": "/crohns-colitis-foundation-resources",
+          "title": "Foundation resources on IBDPal"
         },
         {
-          "url": "/blog/icn-caregiver-coping-resource",
-          "title": "Caregiver coping resource"
+          "url": "/newly-diagnosed",
+          "title": "Newly diagnosed hub"
         },
         {
           "url": "/ibd-awareness-calendar#m-03",
